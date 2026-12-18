@@ -38,7 +38,7 @@ extension LayoutStore {
         case .devin: ["weekly", "extra"]
         case .opencodeGo: ["session", "weekly", "monthly"]
         case .openrouter: ["balance"]
-        case .cursor, .copilot, .grok, .ollama: []
+        case .cursor, .copilot, .grok, .mistral, .ollama: []
         }
         let matches = candidates.filter { preferred.contains($0.descriptor.key) }
         if !matches.isEmpty { return Set(matches.map(\.id)) }

@@ -87,6 +87,12 @@ extension Provider {
                 // readings carried with "cap" in the text, so those never show it twice.
                 metric("payAsYouGo", "Extra Usage", metricLabel: "Pay-as-you-go cap", kind: .count, valueWord: "cap")
             ]
+        case .mistral:
+            [
+                percent("vibe", "Vibe", metricLabel: "Vibe allowance"),
+                percent("api", "API", metricLabel: "API allowance"),
+                metric("payAsYouGo", "Pay-as-You-Go", metricLabel: "Pay-as-you-go", kind: .count)
+            ]
         case .muse:
             [
                 percent("session", "Session", startsOnFirstUse: true),

@@ -17,6 +17,7 @@ How each provider signs in and what its card shows.
 | Copilot organization | Organization and token | Org Credits, Org Spend |
 | Devin | Browser (devin.ai) | Daily, Weekly, Extra Usage |
 | Grok | Device code (xAI) | Weekly, Extra Usage |
+| Mistral | API key | Vibe, API, Pay-as-You-Go |
 | Muse Code | Device code (Meta) | Session, Weekly |
 | Ollama | API key | Session, Weekly, Monthly, Extra Usage, Today, Yesterday, Last 30 Days, Requests |
 | OpenCode | Device code (OpenCode Console) or Go API key | Session, Weekly, Monthly |
@@ -174,6 +175,20 @@ beyond the included pool).
 - Weekly is the shared pool. Extra Usage shows the pay-as-you-go cap and hides when there is no cap
   or a $0 one.
 - A team account has no personal quota. Its card shows the plan and says so.
+
+## Mistral
+
+- Paste an API key from [console.mistral.ai/api-keys](https://console.mistral.ai/api-keys). Your
+  Mistral account must be allowed to view the organization's usage; without that permission, adding
+  the key fails and says so.
+- Every figure belongs to the whole organization, not to the key, so any of its keys shows the same.
+- **Vibe** is the share of the plan's monthly Vibe allowance used, and when it resets.
+- **API** is the share of the organization's monthly API allowance used, and when it resets.
+- **Pay-as-You-Go** shows whether Vibe keeps working, billed extra, once its allowance is used up.
+- An allowance Mistral doesn't report, or reports as zero, stays hidden; Pay-as-You-Go shows only
+  with a Vibe allowance.
+- The card shows the plan Mistral names, read once an hour and on ⌘R.
+- The right-click menu adds an **API Keys** link.
 
 ## Muse Code
 

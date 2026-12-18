@@ -294,6 +294,9 @@
         }
       }
     },
+    "API" : {
+      "shouldTranslate" : false
+    },
     "API Key" : {
       "localizations" : {
         "zh-Hans" : {
@@ -1846,6 +1849,16 @@
         }
       }
     },
+    "Mistral reports no Vibe or API allowance for this organization." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mistral 未报告该组织的 Vibe 或 API 额度。"
+          }
+        }
+      }
+    },
     "Month Through %@" : {
       "localizations" : {
         "zh-Hans" : {
@@ -2092,6 +2105,26 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "“%@”通知"
+          }
+        }
+      }
+    },
+    "Off" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "关闭"
+          }
+        }
+      }
+    },
+    "On" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "开启"
           }
         }
       }
@@ -2472,6 +2505,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "如果浏览器显示了授权码，请粘贴到这里。"
+          }
+        }
+      }
+    },
+    "Pay-as-You-Go" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "按量付费"
           }
         }
       }
@@ -3592,6 +3635,16 @@
         }
       }
     },
+    "This API key’s Mistral account can’t view the organization’s usage. Use a key from an account that can." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "此 API 密钥所属的 Mistral 账户无权查看该组织的用量。请使用有权查看用量的账户的密钥。"
+          }
+        }
+      }
+    },
     "This Copilot account’s saved domain isn’t a GHE.com address. Remove the account and add it again." : {
       "localizations" : {
         "zh-Hans" : {
@@ -3961,6 +4014,9 @@
           }
         }
       }
+    },
+    "Vibe" : {
+      "shouldTranslate" : false
     },
     "View All Usage" : {
       "localizations" : {

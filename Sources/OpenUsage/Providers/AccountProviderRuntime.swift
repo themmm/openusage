@@ -187,6 +187,7 @@ final class AccountProviderRuntime: ProviderRuntime {
             case .copilot: try await refreshCopilot(credential)
             case .devin: try await refreshDevin(credential)
             case .grok: try await refreshGrok(credential)
+            case .mistral: try await refreshMistral(credential)
             case .muse: try await refreshMuse(credential)
             case .ollama: try await refreshOllama(credential)
             case .opencodeGo: try await refreshOpenCode(credential)
@@ -411,6 +412,16 @@ final class AccountProviderRuntime: ProviderRuntime {
             usage.lines.append(.resets(count: resets.count, expiriesAt: resets.map(\.expiresAt)))
         }
         return usage
+    }
+
+    private func refreshMistral(_ credential: AccountCredential) async throws -> ProviderUsage {
+        guard case .apiKey(let key) = credential else { throw ProviderError.invalidResponse }
+        let client = MistralUsageClient(http: http)
+        let budget = try await client.fetchBudget(apiKey: key)
+        if planBodyRead.isDue(at: now()) {
+            planBodyRead.record(successBody(try? await client.fetchSubscription(apiKey: key)), at: now())
+        }
+        return try MistralUsageMapper.map(budgetBody: budget.body, subscriptionBody: planBodyRead.value)
     }
 
     private func successBody(_ response: HTTPResponse?) -> Data? {
