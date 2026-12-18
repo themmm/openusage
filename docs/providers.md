@@ -183,7 +183,7 @@ beyond the included pool).
   the key fails and says so.
 - Every figure belongs to the whole organization, not to the key, so any of its keys shows the same.
 - **Vibe** is the share of the plan's monthly Vibe allowance used, and when it resets.
-- **API** is the share of the organization's monthly API allowance used, and when it resets.
+- **API** is the share of the API allowance used, the API credit that comes with the plan each month, and when it resets.
 - **Pay-as-You-Go** shows whether Vibe keeps working, billed extra, once its allowance is used up.
 - An allowance Mistral doesn't report, or reports as zero, stays hidden; Pay-as-You-Go shows only
   with a Vibe allowance.
